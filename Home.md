@@ -30,6 +30,8 @@ Since the search process is usually computationally very expensive. We often cho
 
 
 ![](https://www.researchgate.net/profile/Waad_Bouaguel/publication/271513838/figure/download/fig4/AS:295116892852225@1447372758044/The-process-of-wrapper-feature-selection.png)
+
+
 One of the most used wrapper methods is the recursive feature elimination algorithm [RFE-sklearn](https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.RFE.html).
 
 
