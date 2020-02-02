@@ -29,7 +29,7 @@ Wrapper methods consider the selection of a set of features as a search problem,
 The search process may be methodical such as a best-first search, it may stochastic such as a random hill-climbing algorithm, or it may use heuristics, like forward and backward passes to add and remove features.
 
 
-![](file:///home/hicham/download.png)
+![](https://www.researchgate.net/profile/Waad_Bouaguel/publication/271513838/figure/download/fig4/AS:295116892852225@1447372758044/The-process-of-wrapper-feature-selection.png)
 An example if a wrapper method is the recursive feature elimination algorithm.
 
 
