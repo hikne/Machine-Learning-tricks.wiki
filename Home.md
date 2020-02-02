@@ -16,6 +16,7 @@ Here are the three general classes of feature selection algorithms:
 ## Filter Methods
 This kind of method are statistical measure based, scoring to each feature. Chi squared test, V-Cramer test, information gain and correlation coefficient scores are among the most used scores. Features are ranked by the the chosen score. Then using some kind of threshold some features can be kept or removed from the dataset.
 
+
 ## Embedded Methods
 Embedded methods learn which features best contribute to the accuracy of the model while the model is being created. The most common type of embedded feature selection methods are regularization methods.
 
@@ -24,19 +25,14 @@ Regularization methods are also called penalization methods that introduce addit
 Examples of regularization algorithms are the LASSO, Elastic Net and Ridge Regression.
 
 ## Wrapper Methods
-Wrapper methods consider the selection of a set of features as a search problem, where different combinations are prepared, evaluated and compared to other combinations. A predictive model us used to evaluate a combination of features and assign a score based on model accuracy.
-
-The search process may be methodical such as a best-first search, it may stochastic such as a random hill-climbing algorithm, or it may use heuristics, like forward and backward passes to add and remove features.
+In this kind of approach we try to use a subset of features and train a model using them. Subset combinations are evaluated and compared. Features are then added or removed based on the inferences that we draw from the previous model.
+Since the search process is usually computationally very expensive. We often chose a stochastic process such as a random hill-climbing algorithm rather than a methodical one such as a best-first search, However we may heuristics, like forward and backward passes in order to speed the selection porcess.
 
 
 ![](https://www.researchgate.net/profile/Waad_Bouaguel/publication/271513838/figure/download/fig4/AS:295116892852225@1447372758044/The-process-of-wrapper-feature-selection.png)
-An example if a wrapper method is the recursive feature elimination algorithm.
+One of the most used wrapper methods is the recursive feature elimination algorithm [RFE-sklearn](https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.RFE.html).
 
 
-Feature Selection Tutorials and Recipes
-We have seen a number of examples of features selection before on this blog.
-
-Feature selection is another key part of the applied machine learning process, like model selection. You cannot fire and forget.
 
 It is important to consider feature selection a part of the model selection process. If you do not, you may inadvertently introduce bias into your models which can result in overfitting.
 
